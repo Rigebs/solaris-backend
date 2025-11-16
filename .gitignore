@@ -1,0 +1,24 @@
+# Archivos y carpetas generadas automáticamente por Python
+__pycache__/
+*.pyc
+*.pyo
+*~
+.pytest_cache/
+
+# Entorno virtual
+.venv/
+venv/
+env/
+/bin/
+/include/
+/lib/
+/share/
+
+# Archivos de configuración y secretos
+.env
+.DS_Store # Mac OS
+Thumbs.db # Windows
+
+# Logs y bases de datos locales
+*.log
+*.sqlite
